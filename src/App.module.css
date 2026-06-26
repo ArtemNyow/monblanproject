@@ -1,0 +1,61 @@
+.viewControls {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin: 20px 0;
+}
+
+.viewBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ccc;
+    padding: 5px;
+    transition: color 0.3s;
+}
+
+.viewBtn.active {
+    color: #3b82f6;
+}
+
+.viewBtn:hover {
+    color: #0050d1;
+}
+
+.loadMorebtn {
+    display: block;
+    margin: 16px auto 98px;
+    padding: 10px 30px;
+    background: transparent;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: -0.03em;
+    color: #929292;
+}
+
+.loadMorebtn:hover {
+    background: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+    .viewControls {
+        justify-content: center;
+        margin: 15px 0;
+    }
+
+    .loadMorebtn {
+        margin-bottom: 50px;
+    }
+}
+
+@media (max-width: 375px) {
+    .viewControls {
+        gap: 20px;
+
+    }
+}

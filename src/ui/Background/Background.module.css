@@ -1,0 +1,41 @@
+.bgContainer {
+    position: static;
+    pointer-events: none;
+
+
+}
+
+.blobTop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50vw;
+    height: 40vh;
+    background-color: #185a5b;
+    -webkit-mask-image: url('/blob-top.svg');
+    mask-image: url('/blob-top.svg');
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: top left;
+    mask-position: top left;
+}
+
+.blobBottom {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 30vw;
+    height: 40vh;
+    background-color: #2b8b6e;
+    -webkit-mask-image: url('/blob-bottom.svg');
+    mask-image: url('/blob-bottom.svg');
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: bottom right;
+    mask-position: bottom right;
+    animation: floatBottom 10s ease-in-out infinite;
+}

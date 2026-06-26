@@ -1,0 +1,66 @@
+.dateFilterContainer {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.dateGroup {
+    display: flex;
+    gap: 10px;
+}
+
+.dateText {
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+}
+
+.dateWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputField {
+    padding: 8px 60px 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 150px;
+
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.inputField:focus {
+    border-color: #3d8eda;
+}
+
+.inputField::placeholder {
+    color: #aaa;
+    opacity: 1;
+}
+
+.iconGroup {
+    position: absolute;
+    right: 8px;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    color: #666;
+}
+
+.clearBtn {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #999;
+}
+
+.calendarIcon {
+    pointer-events: none;
+}

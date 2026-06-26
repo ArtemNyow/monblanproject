@@ -1,0 +1,167 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 40px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 15px -8px rgba(0, 0, 0, 0.2);
+    font-family: 'Roboto', sans-serif;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    width: 100%;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50vw;
+    height: 40vh;
+    background-color: #B9D5CE;
+    -webkit-mask-image: url('/blob-top.svg');
+    mask-image: url('/blob-top.svg');
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: top left;
+    mask-position: top left;
+    pointer-events: none;
+    z-index: -2;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 138px;
+    height: 138px;
+    flex-shrink: 0;
+}
+
+.logo svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.wrapContent {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    flex-grow: 1;
+    max-width: 800px;
+}
+
+.profileInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.titleWrap {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.profileInfo h1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    letter-spacing: -0.01em;
+    color: #000;
+}
+
+.startDateBtn {
+    padding: 6px 12px;
+    border: 1px solid #3d8eda;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: -0.03em;
+    color: #3d8eda;
+    white-space: nowrap;
+}
+
+.statsRow {
+    display: flex;
+    gap: 20px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #000;
+}
+
+.statsRow span {
+    font-weight: 400;
+}
+
+.filterSection {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profileInfo h1 {
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 375px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .wrapContent {
+        align-items: center;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .titleWrap {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .statsRow {
+        justify-content: center;
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .filterSection {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+}

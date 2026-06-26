@@ -1,0 +1,159 @@
+.card {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    transition: 0.3s;
+    background-color: #fff;
+}
+
+.image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 10px;
+    background-color: #fff;
+}
+
+.statsRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.statGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.label {
+    font-weight: bold;
+    margin: 0;
+}
+
+.wrap {
+    display: flex;
+    gap: 10px;
+}
+
+.iconText {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.footer {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    color: #000;
+    display: flex;
+    gap: 15px;
+    padding-top: 10px;
+    justify-content: space-between;
+}
+
+
+.cardList {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    max-width: 100%;
+    gap: 20px;
+    padding: 15px 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cardList .image {
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.cardList .content {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.cardList .statsRow {
+    display: flex;
+    gap: clamp(20px, 5vw, 80px);
+    margin-bottom: 0;
+}
+
+.cardList .wrap {
+    display: flex;
+    gap: 18px;
+}
+
+.cardList .footer {
+    padding-top: 0;
+    margin-left: 20px;
+    color: #000;
+    flex-direction: column;
+    gap: 4px;
+    text-align: right;
+}
+
+
+@media (min-width: 1025px) {
+    .card:not(.cardList) {
+        max-width: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cardList .statsRow {
+        gap: 30px;
+    }
+
+    .cardList .image {
+        width: 100px;
+        height: 75px;
+    }
+}
+
+@media (max-width: 375px) {
+
+    .cardList {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .cardList .image {
+        width: 100%;
+        height: 150px;
+    }
+
+    .cardList .content {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .cardList .statsRow {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .cardList .footer {
+        margin-left: 0;
+        text-align: left;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        border-top: 1px dashed #eee;
+        padding-top: 8px;
+    }
+}
